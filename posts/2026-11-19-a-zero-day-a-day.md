@@ -10,7 +10,7 @@ tags: ["security", "java", "kubernetes", "ai", "production", "saga"]
 
 # A Zero Day a Day
 
-_The [First Responder saga](https://scriptease.dev/sagas/#first-responder): [1. Report to Production in Nine Minutes](https://scriptease.dev/posts/2026-11-18-report-to-production-in-nine-minutes/) · 2. A Zero Day a Day_
+_The [First Responder saga](https://scriptease.dev/sagas/#first-responder): [1. Report to Production in Nine Minutes](https://scriptease.dev/posts/2026-11-18-report-to-production-in-nine-minutes/) · 2. A Zero Day a Day · [3. Feedback Loop](https://scriptease.dev/posts/2026-12-02-feedback-loop/)_
 
 Tuesday night our servers got a new kernel. Wednesday morning two of them kept dying, every minute or so. By Wednesday evening we had worked around a security hole on our Java servers.
 

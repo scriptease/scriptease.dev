@@ -1,5 +1,22 @@
 window.POSTS = [
   {
+    "slug": "2026-12-02-feedback-loop",
+    "title": "Feedback Loop",
+    "hook": "A screenshot landed in our team chat: an iPad that couldn't sync, and an error that just said \\\"Error 0\\\". We spent the next six hours cutting through bugs that were real but weren't it. When the one report with the full data finally arrived, it took us twenty minutes.",
+    "date": "2026-12-02",
+    "month": "2026-12",
+    "tags": [
+      "debugging",
+      "ios",
+      "production",
+      "ai",
+      "saga"
+    ],
+    "sagas": [
+      "First Responder"
+    ]
+  },
+  {
     "slug": "2026-11-21-fake-it-till-you-merge-it",
     "title": "Fake It Till You Merge It",
     "hook": "For three weeks I had a working prototype, and I didn't want to run it. Then I read about someone who hadn't built one at all. They'd built an impostor.",

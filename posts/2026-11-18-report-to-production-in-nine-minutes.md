@@ -10,7 +10,7 @@ tags: ["ai", "claude", "agent", "debugging", "production", "saga"]
 
 # Report to Production in Nine Minutes
 
-_The [First Responder saga](https://scriptease.dev/sagas/#first-responder): 1. Report to Production in Nine Minutes · [2. A Zero Day a Day](https://scriptease.dev/posts/2026-11-19-a-zero-day-a-day/)_
+_The [First Responder saga](https://scriptease.dev/sagas/#first-responder): 1. Report to Production in Nine Minutes · [2. A Zero Day a Day](https://scriptease.dev/posts/2026-11-19-a-zero-day-a-day/) · [3. Feedback Loop](https://scriptease.dev/posts/2026-12-02-feedback-loop/)_
 
 Iceberg, right ahead.
 
