@@ -10,7 +10,7 @@ tags: ["ai", "llm", "localai", "webgl", "saga"]
 
 # Make No Mistakes
 
-_The [Local AI saga](https://scriptease.dev/sagas/#local-ai): [1. Little Gemma vs Big Desk](https://scriptease.dev/posts/2026-07-05-little-gemma-vs-big-desk/) · [2. Three Different OCRs](https://scriptease.dev/posts/2026-07-29-three-different-ocrs/) · [3. Friendly Competition](https://scriptease.dev/posts/2026-08-16-friendly-competition/) · [4. 95% Done, 100% Blue Sky](https://scriptease.dev/posts/2026-08-17-95-done-100-blue-sky/) · [5. Lost in Compression](https://scriptease.dev/posts/2026-08-25-lost-in-compression/) · [6. Qwen Revisited](https://scriptease.dev/posts/2026-09-06-qwen-revisited/) · 7. Make No Mistakes_
+_The [Local AI saga](https://scriptease.dev/sagas/#local-ai): [1. Little Gemma vs Big Desk](https://scriptease.dev/posts/2026-07-05-little-gemma-vs-big-desk/) · [2. Three Different OCRs](https://scriptease.dev/posts/2026-07-29-three-different-ocrs/) · [3. Friendly Competition](https://scriptease.dev/posts/2026-08-16-friendly-competition/) · [4. 95% Done, 100% Blue Sky](https://scriptease.dev/posts/2026-08-17-95-done-100-blue-sky/) · [5. Lost in Compression](https://scriptease.dev/posts/2026-08-25-lost-in-compression/) · [6. Qwen Revisited](https://scriptease.dev/posts/2026-09-06-qwen-revisited/) · 7. Make No Mistakes · [8. Hmmm Hmmm](https://scriptease.dev/posts/2026-12-04-hmmm-hmmm/)_
 
 Every AI model I've run on my laptop could build something on the first try. Point at a mistake and some could fix it. None could fix one I couldn't point at. This morning one did.
 

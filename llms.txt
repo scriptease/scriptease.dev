@@ -6,6 +6,7 @@ Every post is available as markdown: append `.md` to the post URL without the tr
 
 ## Posts
 
+- [Hmmm Hmmm](https://scriptease.dev/posts/2026-12-04-hmmm-hmmm.md): A week ago a friend sent me a riddle. An AI in the cloud solved it in 40 seconds. This morning I gave it to the new AI on my laptop. It took 48 minutes, five hints and 8,851 hmms, and the hints that cracked it came from the AI in the cloud.
 - [Make No Mistakes](https://scriptease.dev/posts/2026-12-04-make-no-mistakes.md): Every AI model I've run on my laptop could build something on the first try. Point at a mistake and some could fix it. None could fix one I couldn't point at. This morning one did.
 - [Feedback Loop](https://scriptease.dev/posts/2026-12-02-feedback-loop.md): A screenshot landed in our team chat: an iPad that couldn't sync, and an error that just said \"Error 0\". We spent the next six hours cutting through bugs that were real but weren't it. When the one report with the full data finally arrived, it took us twenty minutes.
 - [Fake It Till You Merge It](https://scriptease.dev/posts/2026-11-21-fake-it-till-you-merge-it.md): For three weeks I had a working prototype, and I didn't want to run it. Then I read about someone who hadn't built one at all. They'd built an impostor.

@@ -7,7 +7,61 @@
 <atom:link href="https://scriptease.dev/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Notes from building with AI, one story at a time.</description>
 <language>en</language>
-<lastBuildDate>Fri, 04 Dec 2026 10:45:04 +0100</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 14:23:52 +0100</lastBuildDate>
+<item>
+<title>Hmmm Hmmm</title>
+<link>https://scriptease.dev/posts/2026-12-04-hmmm-hmmm/</link>
+<guid isPermaLink="true">https://scriptease.dev/posts/2026-12-04-hmmm-hmmm/</guid>
+<pubDate>Fri, 04 Dec 2026 14:23:52 +0100</pubDate>
+<category>ai</category><category>llm</category><category>localai</category><category>puzzle</category><category>cryptography</category><category>saga</category><description>A week ago a friend sent me a riddle. An AI in the cloud solved it in 40 seconds. This morning I gave it to the new AI on my laptop. It took 48 minutes, five hints and 8,851 hmms, and the hints that cracked it came from the AI in the cloud.</description>
+<content:encoded><![CDATA[<article class="post">
+<h1>Hmmm Hmmm</h1>
+<p class="post-tags"><a href="/tags/ai/">#ai</a> <a href="/tags/llm/">#llm</a> <a href="/tags/localai/">#localai</a> <a href="/tags/puzzle/">#puzzle</a> <a href="/tags/cryptography/">#cryptography</a> <a href="/tags/saga/">#saga</a></p>
+<p><em>The <a href="/sagas/#local-ai">Local AI saga</a>: <a href="/posts/2026-07-05-little-gemma-vs-big-desk/">1. Little Gemma vs Big Desk</a> · <a href="/posts/2026-07-29-three-different-ocrs/">2. Three Different OCRs</a> · <a href="/posts/2026-08-16-friendly-competition/">3. Friendly Competition</a> · <a href="/posts/2026-08-17-95-done-100-blue-sky/">4. 95% Done, 100% Blue Sky</a> · <a href="/posts/2026-08-25-lost-in-compression/">5. Lost in Compression</a> · <a href="/posts/2026-09-06-qwen-revisited/">6. Qwen Revisited</a> · <a href="/posts/2026-12-04-make-no-mistakes/">7. Make No Mistakes</a> · 8. Hmmm Hmmm</em></p>
+<p>A week ago a friend sent me a riddle. An AI in the cloud solved it in 40 seconds. This morning I gave it to the new AI on my laptop. It took 48 minutes, five hints and 8,851 hmms, and the hints that cracked it came from the AI in the cloud.</p>
+<h2>Four lines of grunts</h2>
+<pre><code>Ug Ag Ug Oggg Ugg Ag Ug, Oggggggg Ag Oggg: Uggg Ag. Oggg Aggg Oggg
+Agg Ug Oggggggg Ug Ag Ug? Oggg! Uggg Ag Oggg Ug Ag! …
+</code></pre>
+<p>I pasted it into Claude, the big AI I work with every day, which runs in the cloud. It wrote itself a little program, and 40 seconds later handed me a dinner suggestion: there's a good Italian place around the corner, <a href="https://ilritrovo.de">Il Ritrovo</a>. Around his corner: my friend lives right next to it.</p>
+<p>It was Morse code, the alphabet you can tap out in dots and dashes. <em>Ugg</em> was two dots. <em>Ag</em> was one dash. The O's were the pauses: three g's between letters, seven between words.</p>
+<p>Two days later I gave it to Inkling 2 Mini, another AI that runs on my laptop. Three times. Every run ended the same way: it wrote so much that the app cut it off. Once it tried Morse, built a table that turned every A back into an A, and called it <em>"Dumb approach."</em> In the longest run, 22 minutes, it wrote: <em>"Hmm, I'm going in circles."</em></p>
+<p>This morning <a href="/posts/2026-12-04-make-no-mistakes/">Qwen 4 had just fixed its own bugs from screenshots</a>. I gave it the same riddle, no hints.</p>
+<h2>Hmm</h2>
+<p>It thought for 14 minutes.</p>
+<p>It ignored the punctuation. That left nine different grunts, each a vowel followed by a string of g's. It worked out that the vowel and the count both mattered.</p>
+<p>Then it stopped, which Inkling never did: <em>"without the key or one hint from your friend, there's no unique answer."</em> It asked me three questions to pass on.</p>
+<p>I answered its questions. I told it to try Morse. The answer was in German and started with <em>Es</em>. After the Morse, the letters had to move around the alphabet, an old Roman trick. It kept asking for examples: could my friend write <em>HALLO</em> in the same code? Then <em>SOS</em>? Then <em>ES</em>?</p>
+<p>In one answer it switched to Chinese mid-sentence: <em>"praktisch确定确定确定 — also praktisch sicher bestimmen und二分二分二分二分二分 — sorry, praktisch sicher bestimmen."</em></p>
+<p>By then it knew one grunt wasn't one letter. It still couldn't read the message.</p>
+<h2>Do you have tips for Qwen?</h2>
+<p>So I went back to Claude and pasted Qwen's latest answer: <em>do you have tips for qwen?</em></p>
+<p>Claude spotted two snags. Qwen was reading <em>Ugg</em> as one longer beep. It meant two short ones. And Qwen was looking for <em>Es</em> before it had shifted the letters. All those requests for examples, Claude said, were a symptom: <em>"Local models fall back to asking for data when they lose confidence."</em></p>
+<p>Then it wrote me hints, weakest first, in German so I could paste them.</p>
+<p>I only gave it two. Qwen started humming again and worked out what the grunts stood for. Then it used ROT13, which I'd hoped it would get from the Roman hint: move each letter 13 places around the alphabet, so A becomes N. It came back with the first four letters: <em>"Es gi…"</em></p>
+<p>I was so proud of my little Qwen.</p>
+<h2>Very likely my fault, not yours</h2>
+<p>In the same answer it flagged a problem. One letter, dot dot dash dot, was <em>"kein gültiger Morse-Buchstabe"</em>, not a valid Morse letter. Could I recount the g's? <em>"Das ist sehr wahrscheinlich meine Schuld, nicht deine."</em> That's very likely my fault, not yours.</p>
+<p>Dot dot dash dot is F.</p>
+<p>Back to Claude. It confirmed the F. It also suggested Qwen was reading the g's in clumps, the way you take in a whole word without reading every letter. Claude put the counts right in the riddle: <em>U2 A1 U1</em> instead of <em>Ugg Ag Ug</em>.</p>
+<p>I sent that, plus one sentence: dot dot dash dot IS F.</p>
+<h2>Hmm, hmm. Hmm, hmm, hmm.</h2>
+<p>Ten minutes later it had the words: <em>Es gibt einen guten Italiener um die Ecke.</em> There's a good Italian restaurant around the corner.</p>
+<p>Every letter right.</p>
+<p><img alt="The answer in the chat window: a decoding table from U1 A1 U1 to &quot;Es gibt&quot;, then the result „Es gibt einen guten Italiener um die Ecke: Il Ritrovo!&quot; Bottom right: 177.156 tokens." src="assets/hmmm-hmmm/qwen-answer.png" /></p>
+<p><em>Bottom right: 177,156 tokens of conversation, most of it its own thinking.</em></p>
+<p>Then it asked me to have my friend retype three spots. The F I'd just told it was right. A Z it said didn't exist in Morse. And the full stop, which it tried to split into letters. <em>"Dann ist der Text zu 100 % vollständig."</em> Then the text would be 100% complete.</p>
+<p>48 minutes and 177,000 tokens in, it still had every hint straight.</p>
+<p>Afterwards I counted 8,851 <em>hmms</em> in the text Qwen wrote while it worked through six answers. In the last round, more than one word in five was <em>hmm</em>. It ended like this:</p>
+<blockquote>
+<p>Hmm, hmm. Hmm, hmm, hmm. Hmm, hmm: hmm, maybe it's "ROT13 of something". Hmm.</p>
+</blockquote>
+<h2>Hmm!</h2>
+<p>Last time, Qwen impressed me with how diligently it fixed its own mistakes. This time it climbed the hill the earlier models never got up: it sank 177,000 tokens into it and still came out with the answer.</p>
+<p>It's easy to get lost in your own thoughts. That's what happened to most of the models in this series.</p>
+<p>Qwen was the first one to pull through.</p>
+</article>]]></content:encoded>
+</item>
 <item>
 <title>Make No Mistakes</title>
 <link>https://scriptease.dev/posts/2026-12-04-make-no-mistakes/</link>
@@ -17,7 +71,7 @@
 <content:encoded><![CDATA[<article class="post">
 <h1>Make No Mistakes</h1>
 <p class="post-tags"><a href="/tags/ai/">#ai</a> <a href="/tags/llm/">#llm</a> <a href="/tags/localai/">#localai</a> <a href="/tags/webgl/">#webgl</a> <a href="/tags/saga/">#saga</a></p>
-<p><em>The <a href="/sagas/#local-ai">Local AI saga</a>: <a href="/posts/2026-07-05-little-gemma-vs-big-desk/">1. Little Gemma vs Big Desk</a> · <a href="/posts/2026-07-29-three-different-ocrs/">2. Three Different OCRs</a> · <a href="/posts/2026-08-16-friendly-competition/">3. Friendly Competition</a> · <a href="/posts/2026-08-17-95-done-100-blue-sky/">4. 95% Done, 100% Blue Sky</a> · <a href="/posts/2026-08-25-lost-in-compression/">5. Lost in Compression</a> · <a href="/posts/2026-09-06-qwen-revisited/">6. Qwen Revisited</a> · 7. Make No Mistakes</em></p>
+<p><em>The <a href="/sagas/#local-ai">Local AI saga</a>: <a href="/posts/2026-07-05-little-gemma-vs-big-desk/">1. Little Gemma vs Big Desk</a> · <a href="/posts/2026-07-29-three-different-ocrs/">2. Three Different OCRs</a> · <a href="/posts/2026-08-16-friendly-competition/">3. Friendly Competition</a> · <a href="/posts/2026-08-17-95-done-100-blue-sky/">4. 95% Done, 100% Blue Sky</a> · <a href="/posts/2026-08-25-lost-in-compression/">5. Lost in Compression</a> · <a href="/posts/2026-09-06-qwen-revisited/">6. Qwen Revisited</a> · 7. Make No Mistakes · <a href="/posts/2026-12-04-hmmm-hmmm/">8. Hmmm Hmmm</a></em></p>
 <p>Every AI model I've run on my laptop could build something on the first try. Point at a mistake and some could fix it. None could fix one I couldn't point at. This morning one did.</p>
 <h2>Memory huggers</h2>
 <p>Qwen 4 is out. Qwen is the model family that has been the main character of this saga: it <a href="/posts/2026-08-16-friendly-competition/">won my aquarium contest</a>, <a href="/posts/2026-08-17-95-done-100-blue-sky/">designed a temple in August it could never show me</a>, and <a href="/posts/2026-09-06-qwen-revisited/">built me a new one in September</a>.</p>
@@ -2283,7 +2337,7 @@ Sol verdict: approved
 <content:encoded><![CDATA[<article class="post">
 <h1>Qwen Revisited</h1>
 <p class="post-tags"><a href="/tags/ai/">#ai</a> <a href="/tags/llm/">#llm</a> <a href="/tags/localai/">#localai</a> <a href="/tags/webgl/">#webgl</a> <a href="/tags/saga/">#saga</a></p>
-<p><em>The <a href="/sagas/#local-ai">Local AI saga</a>: <a href="/posts/2026-07-05-little-gemma-vs-big-desk/">1. Little Gemma vs Big Desk</a> · <a href="/posts/2026-07-29-three-different-ocrs/">2. Three Different OCRs</a> · <a href="/posts/2026-08-16-friendly-competition/">3. Friendly Competition</a> · <a href="/posts/2026-08-17-95-done-100-blue-sky/">4. 95% Done, 100% Blue Sky</a> · <a href="/posts/2026-08-25-lost-in-compression/">5. Lost in Compression</a> · 6. Qwen Revisited · <a href="/posts/2026-12-04-make-no-mistakes/">7. Make No Mistakes</a></em></p>
+<p><em>The <a href="/sagas/#local-ai">Local AI saga</a>: <a href="/posts/2026-07-05-little-gemma-vs-big-desk/">1. Little Gemma vs Big Desk</a> · <a href="/posts/2026-07-29-three-different-ocrs/">2. Three Different OCRs</a> · <a href="/posts/2026-08-16-friendly-competition/">3. Friendly Competition</a> · <a href="/posts/2026-08-17-95-done-100-blue-sky/">4. 95% Done, 100% Blue Sky</a> · <a href="/posts/2026-08-25-lost-in-compression/">5. Lost in Compression</a> · 6. Qwen Revisited · <a href="/posts/2026-12-04-make-no-mistakes/">7. Make No Mistakes</a> · <a href="/posts/2026-12-04-hmmm-hmmm/">8. Hmmm Hmmm</a></em></p>
 <p>Three weeks ago a model on my laptop designed a Japanese temple and never got to see it. On Sunday I gave it a third try. The temple appeared on my iPad on the first attempt — and by evening the model had looked at a photo of it and pointed at its own mistakes.</p>
 <h2>Third engine, same spec</h2>
 <p>Qwen 3.8 had already <a href="/posts/2026-08-16-friendly-competition/">won my aquarium contest</a>, <a href="/posts/2026-08-17-95-done-100-blue-sky/">designed a temple it could not render</a>, and <a href="/posts/2026-08-25-lost-in-compression/">shown me that two "3-bit" copies of one model can behave like strangers</a>. Same 27-billion-parameter model every time — the same brain. What changed between chapters was the software that runs it, the engine, and how the model had been shrunk to fit my laptop.</p>
@@ -2715,7 +2769,7 @@ visualization while building it and asked the agent to rename the employer-speci
 <h1>Lost in Compression — A 3-Bit Journey</h1>
 <p class="post-tags"><a href="/tags/ai/">#ai</a> <a href="/tags/llm/">#llm</a> <a href="/tags/claude/">#claude</a> <a href="/tags/localai/">#localai</a> <a href="/tags/underwater/">#underwater</a> <a href="/tags/saga/">#saga</a></p>
 <p><em>The <a href="/sagas/#fish-slop">Fish Slop saga</a>: <a href="/posts/2026-07-31-hosting-fish-slop/">1. Hosting Fish Slop</a> · <a href="/posts/2026-08-09-mugging-the-mugger/">2. Mugging the mugger</a> · <a href="/posts/2026-08-09-overachiever/">3. Overachiever</a> · <a href="/posts/2026-08-16-friendly-competition/">4. Friendly Competition</a> · 5. Lost in Compression</em></p>
-<p><em>The <a href="/sagas/#local-ai">Local AI saga</a>: <a href="/posts/2026-07-05-little-gemma-vs-big-desk/">1. Little Gemma vs Big Desk</a> · <a href="/posts/2026-07-29-three-different-ocrs/">2. Three Different OCRs</a> · <a href="/posts/2026-08-16-friendly-competition/">3. Friendly Competition</a> · <a href="/posts/2026-08-17-95-done-100-blue-sky/">4. 95% Done, 100% Blue Sky</a> · 5. Lost in Compression · <a href="/posts/2026-09-06-qwen-revisited/">6. Qwen Revisited</a> · <a href="/posts/2026-12-04-make-no-mistakes/">7. Make No Mistakes</a></em></p>
+<p><em>The <a href="/sagas/#local-ai">Local AI saga</a>: <a href="/posts/2026-07-05-little-gemma-vs-big-desk/">1. Little Gemma vs Big Desk</a> · <a href="/posts/2026-07-29-three-different-ocrs/">2. Three Different OCRs</a> · <a href="/posts/2026-08-16-friendly-competition/">3. Friendly Competition</a> · <a href="/posts/2026-08-17-95-done-100-blue-sky/">4. 95% Done, 100% Blue Sky</a> · 5. Lost in Compression · <a href="/posts/2026-09-06-qwen-revisited/">6. Qwen Revisited</a> · <a href="/posts/2026-12-04-make-no-mistakes/">7. Make No Mistakes</a> · <a href="/posts/2026-12-04-hmmm-hmmm/">8. Hmmm Hmmm</a></em></p>
 <p>It started on Reddit: someone had benchmarked the exact model I already run, on the exact laptop I own, and it ran twice as fast — in an engine I'd written off months ago.</p>
 <h2>Let's give it another shot</h2>
 <p>You may remember Qwen 3.8 — the model that <a href="/posts/2026-08-16-friendly-competition/">won the aquarium contest</a> on my laptop, then <a href="/posts/2026-08-17-95-done-100-blue-sky/">designed a temple it could never render</a>. It earned a permanent spot on my machine. So a Reddit thread breaking down that exact model's speed on my exact machine had my full attention — and its verdict was that the fastest way to run it was an engine called oMLX — the program that actually runs a model — built specifically for Macs.</p>
@@ -3007,7 +3061,7 @@ visualization while building it and asked the agent to rename the employer-speci
 <content:encoded><![CDATA[<article class="post">
 <h1>95% Done, 100% Blue Sky</h1>
 <p class="post-tags"><a href="/tags/ai/">#ai</a> <a href="/tags/llm/">#llm</a> <a href="/tags/localai/">#localai</a> <a href="/tags/webgl/">#webgl</a> <a href="/tags/saga/">#saga</a></p>
-<p><em>The <a href="/sagas/#local-ai">Local AI saga</a>: <a href="/posts/2026-07-05-little-gemma-vs-big-desk/">1. Little Gemma vs Big Desk</a> · <a href="/posts/2026-07-29-three-different-ocrs/">2. Three Different OCRs</a> · <a href="/posts/2026-08-16-friendly-competition/">3. Friendly Competition</a> · 4. 95% Done, 100% Blue Sky · <a href="/posts/2026-08-25-lost-in-compression/">5. Lost in Compression</a> · <a href="/posts/2026-09-06-qwen-revisited/">6. Qwen Revisited</a> · <a href="/posts/2026-12-04-make-no-mistakes/">7. Make No Mistakes</a></em></p>
+<p><em>The <a href="/sagas/#local-ai">Local AI saga</a>: <a href="/posts/2026-07-05-little-gemma-vs-big-desk/">1. Little Gemma vs Big Desk</a> · <a href="/posts/2026-07-29-three-different-ocrs/">2. Three Different OCRs</a> · <a href="/posts/2026-08-16-friendly-competition/">3. Friendly Competition</a> · 4. 95% Done, 100% Blue Sky · <a href="/posts/2026-08-25-lost-in-compression/">5. Lost in Compression</a> · <a href="/posts/2026-09-06-qwen-revisited/">6. Qwen Revisited</a> · <a href="/posts/2026-12-04-make-no-mistakes/">7. Make No Mistakes</a> · <a href="/posts/2026-12-04-hmmm-hmmm/">8. Hmmm Hmmm</a></em></p>
 <p>I asked a 13-gigabyte model on my laptop to build me a Japanese temple. It designed something beautiful, and then spent all evening failing to show it to me. It still has never seen it.</p>
 <h2>Let's try something harder</h2>
 <p>Last week I made the small AIs on my laptop draw an aquarium, and one of them finally passed. An aquarium is a flat drawing that moves — fish, corals, a bit of light. Good enough as an entrance exam.</p>
@@ -3075,7 +3129,7 @@ any libraries, and it must render even in Safari on the iPad
 <h1>Friendly Competition</h1>
 <p class="post-tags"><a href="/tags/ai/">#ai</a> <a href="/tags/llm/">#llm</a> <a href="/tags/claude/">#claude</a> <a href="/tags/localai/">#localai</a> <a href="/tags/underwater/">#underwater</a> <a href="/tags/saga/">#saga</a></p>
 <p><em>The <a href="/sagas/#fish-slop">Fish Slop saga</a>: <a href="/posts/2026-07-31-hosting-fish-slop/">1. Hosting Fish Slop</a> · <a href="/posts/2026-08-09-mugging-the-mugger/">2. Mugging the mugger</a> · <a href="/posts/2026-08-09-overachiever/">3. Overachiever</a> · 4. Friendly Competition · <a href="/posts/2026-08-25-lost-in-compression/">5. Lost in Compression</a></em></p>
-<p><em>The <a href="/sagas/#local-ai">Local AI saga</a>: <a href="/posts/2026-07-05-little-gemma-vs-big-desk/">1. Little Gemma vs Big Desk</a> · <a href="/posts/2026-07-29-three-different-ocrs/">2. Three Different OCRs</a> · 3. Friendly Competition · <a href="/posts/2026-08-17-95-done-100-blue-sky/">4. 95% Done, 100% Blue Sky</a> · <a href="/posts/2026-08-25-lost-in-compression/">5. Lost in Compression</a> · <a href="/posts/2026-09-06-qwen-revisited/">6. Qwen Revisited</a> · <a href="/posts/2026-12-04-make-no-mistakes/">7. Make No Mistakes</a></em></p>
+<p><em>The <a href="/sagas/#local-ai">Local AI saga</a>: <a href="/posts/2026-07-05-little-gemma-vs-big-desk/">1. Little Gemma vs Big Desk</a> · <a href="/posts/2026-07-29-three-different-ocrs/">2. Three Different OCRs</a> · 3. Friendly Competition · <a href="/posts/2026-08-17-95-done-100-blue-sky/">4. 95% Done, 100% Blue Sky</a> · <a href="/posts/2026-08-25-lost-in-compression/">5. Lost in Compression</a> · <a href="/posts/2026-09-06-qwen-revisited/">6. Qwen Revisited</a> · <a href="/posts/2026-12-04-make-no-mistakes/">7. Make No Mistakes</a> · <a href="/posts/2026-12-04-hmmm-hmmm/">8. Hmmm Hmmm</a></em></p>
 <p>This week I made the two newest local AIs on my laptop compete: draw me an aquarium. One finished in four minutes. The other one needed four tries and a pep talk — but still won.</p>
 <h2>A big catch for small models</h2>
 <p>I run AI models on my own laptop. Not the famous ones that live in a datacenter — small ones, compressed until they fit into a MacBook's memory, the way you'd shrink a photo to email it. The fun of it is finding out what survives the shrinking.</p>
@@ -3614,7 +3668,7 @@ Ah an idea can we test that you can drag the shark?
 <content:encoded><![CDATA[<article class="post">
 <h1>OCR — Three Letters, Three Completely Different Things</h1>
 <p class="post-tags"><a href="/tags/ai/">#ai</a> <a href="/tags/llm/">#llm</a> <a href="/tags/macos/">#macos</a> <a href="/tags/claude/">#claude</a> <a href="/tags/automation/">#automation</a> <a href="/tags/localai/">#localai</a> <a href="/tags/saga/">#saga</a></p>
-<p><em>The <a href="/sagas/#local-ai">Local AI saga</a>: <a href="/posts/2026-07-05-little-gemma-vs-big-desk/">1. Little Gemma vs Big Desk</a> · 2. Three Different OCRs · <a href="/posts/2026-08-16-friendly-competition/">3. Friendly Competition</a> · <a href="/posts/2026-08-17-95-done-100-blue-sky/">4. 95% Done, 100% Blue Sky</a> · <a href="/posts/2026-08-25-lost-in-compression/">5. Lost in Compression</a> · <a href="/posts/2026-09-06-qwen-revisited/">6. Qwen Revisited</a> · <a href="/posts/2026-12-04-make-no-mistakes/">7. Make No Mistakes</a></em></p>
+<p><em>The <a href="/sagas/#local-ai">Local AI saga</a>: <a href="/posts/2026-07-05-little-gemma-vs-big-desk/">1. Little Gemma vs Big Desk</a> · 2. Three Different OCRs · <a href="/posts/2026-08-16-friendly-competition/">3. Friendly Competition</a> · <a href="/posts/2026-08-17-95-done-100-blue-sky/">4. 95% Done, 100% Blue Sky</a> · <a href="/posts/2026-08-25-lost-in-compression/">5. Lost in Compression</a> · <a href="/posts/2026-09-06-qwen-revisited/">6. Qwen Revisited</a> · <a href="/posts/2026-12-04-make-no-mistakes/">7. Make No Mistakes</a> · <a href="/posts/2026-12-04-hmmm-hmmm/">8. Hmmm Hmmm</a></em></p>
 <p>I typed a three-letter command to run an AI code reviewer. It ran a screenshot reader instead. By the end of that week I had three different things called OCR living on my Mac, and not one of them had ever heard of the other two.</p>
 <h2>Same three letters, three strangers</h2>
 <p>OCR normally means one thing: optical character recognition — pulling the words out of a picture, so a photo of a page turns into text you can copy. That's the textbook definition, and it was the least of my problems.</p>
@@ -4816,7 +4870,7 @@ I own the story and supply the lived details. You supply digging and craft.
 <content:encoded><![CDATA[<article class="post">
 <h1>Little Gemma vs Big Desk</h1>
 <p class="post-tags"><a href="/tags/ai/">#ai</a> <a href="/tags/llm/">#llm</a> <a href="/tags/ml/">#ml</a> <a href="/tags/macos/">#macos</a> <a href="/tags/privacy/">#privacy</a> <a href="/tags/localai/">#localai</a> <a href="/tags/saga/">#saga</a></p>
-<p><em>The <a href="/sagas/#local-ai">Local AI saga</a>: 1. Little Gemma vs Big Desk · <a href="/posts/2026-07-29-three-different-ocrs/">2. Three Different OCRs</a> · <a href="/posts/2026-08-16-friendly-competition/">3. Friendly Competition</a> · <a href="/posts/2026-08-17-95-done-100-blue-sky/">4. 95% Done, 100% Blue Sky</a> · <a href="/posts/2026-08-25-lost-in-compression/">5. Lost in Compression</a> · <a href="/posts/2026-09-06-qwen-revisited/">6. Qwen Revisited</a> · <a href="/posts/2026-12-04-make-no-mistakes/">7. Make No Mistakes</a></em></p>
+<p><em>The <a href="/sagas/#local-ai">Local AI saga</a>: 1. Little Gemma vs Big Desk · <a href="/posts/2026-07-29-three-different-ocrs/">2. Three Different OCRs</a> · <a href="/posts/2026-08-16-friendly-competition/">3. Friendly Competition</a> · <a href="/posts/2026-08-17-95-done-100-blue-sky/">4. 95% Done, 100% Blue Sky</a> · <a href="/posts/2026-08-25-lost-in-compression/">5. Lost in Compression</a> · <a href="/posts/2026-09-06-qwen-revisited/">6. Qwen Revisited</a> · <a href="/posts/2026-12-04-make-no-mistakes/">7. Make No Mistakes</a> · <a href="/posts/2026-12-04-hmmm-hmmm/">8. Hmmm Hmmm</a></em></p>
 <p>I handed a program running entirely on my laptop a screenshot of a garbled, obfuscated error message — the kind even I have to squint at — and it typed every character back to me, exactly. Then, on a whim, I asked it to sketch what the screen looked like in little text characters — ASCII art. It did that too, boxes and all.</p>
 <p>No internet. No account. No bill. The whole thing fits in about six gigabytes of memory and answers in a second or two. That was the moment I knew I had to find something for it to do.</p>
 <h2>A confession</h2>
