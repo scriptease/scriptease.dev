@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/theme-init.js"></script>
+<title>Make No Mistakes — scriptease.dev</title>
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="scriptease.dev">
+<meta property="og:title" content="Make No Mistakes">
+<meta property="og:description" content="Every AI model I've run on my laptop could build something on the first try. Point at a mistake and some could fix it. None could fix one I couldn't point at. This morning one did.">
+<meta property="og:url" content="https://scriptease.dev/posts/2026-12-04-make-no-mistakes/">
+<meta property="og:image" content="https://scriptease.dev/apple-touch-icon.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="scriptease.dev" href="/feed.xml">
+<link rel="alternate" type="text/markdown" href="/posts/2026-12-04-make-no-mistakes.md">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="site">
+  <a class="brand" href="/"><img class="brand-shark" src="/shark.png" alt="" width="20" height="20"> scriptease.dev</a>
+  <div class="header-actions">
+    <div class="site-search" id="site-search">
+      <input class="search-input" id="search-input" type="search" placeholder="Search posts…" aria-label="Search posts">
+      <button class="search-toggle" id="search-toggle" aria-label="Search" title="Search" aria-expanded="false">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+      </button>
+      <div class="search-results" id="search-results" hidden></div>
+    </div>
+    <a class="rss-link" href="/feed.xml" aria-label="RSS feed" title="RSS feed">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><circle cx="6.2" cy="17.8" r="2.2"/><path d="M4 4v3a13 13 0 0 1 13 13h3A16 16 0 0 0 4 4z"/><path d="M4 10.5v3A6.5 6.5 0 0 1 10.5 20h3A9.5 9.5 0 0 0 4 10.5z"/></svg>
+    </a>
+    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+      <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6L19 19M19 5l-1.4 1.4M6.4 17.6L5 19"/></svg>
+    </button>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+<div class="layout">
+  <main>
+<article class="post">
+<h1>Make No Mistakes</h1>
+<p class="post-tags"><a href="/tags/ai/">#ai</a> <a href="/tags/llm/">#llm</a> <a href="/tags/localai/">#localai</a> <a href="/tags/webgl/">#webgl</a> <a href="/tags/saga/">#saga</a></p>
+<p><em>The <a href="/sagas/#local-ai">Local AI saga</a>: <a href="/posts/2026-07-05-little-gemma-vs-big-desk/">1. Little Gemma vs Big Desk</a> · <a href="/posts/2026-07-29-three-different-ocrs/">2. Three Different OCRs</a> · <a href="/posts/2026-08-16-friendly-competition/">3. Friendly Competition</a> · <a href="/posts/2026-08-17-95-done-100-blue-sky/">4. 95% Done, 100% Blue Sky</a> · <a href="/posts/2026-08-25-lost-in-compression/">5. Lost in Compression</a> · <a href="/posts/2026-09-06-qwen-revisited/">6. Qwen Revisited</a> · 7. Make No Mistakes</em></p>
+<p>Every AI model I've run on my laptop could build something on the first try. Point at a mistake and some could fix it. None could fix one I couldn't point at. This morning one did.</p>
+<h2>Memory huggers</h2>
+<p>Qwen 4 is out. Qwen is the model family that has been the main character of this saga: it <a href="/posts/2026-08-16-friendly-competition/">won my aquarium contest</a>, <a href="/posts/2026-08-17-95-done-100-blue-sky/">designed a temple in August it could never show me</a>, and <a href="/posts/2026-09-06-qwen-revisited/">built me a new one in September</a>.</p>
+<p>This morning I sent my assistant to do the homework: find a shrunk-down copy of the new model that fits my laptop, upgrade the engine that runs it, download it, and run my usual tests.</p>
+<p>The download was 33 gigabytes. The engine refused to load it.</p>
+<p>It has a guard that checks free memory before loading a model, so a big model can't freeze the whole machine. The model needed 22 gigabytes of working memory. The guard allowed 13.</p>
+<p>My assistant went looking for what was taking the rest. The worst one was a program I wasn't even using: Docker, a tool for building software, keeps a small computer running inside my laptop. It was sitting on 11 gigabytes and doing nothing. My assistant quit Docker. The guard raised its limit. Still three and a half gigabytes short. I closed apps until it fit.</p>
+<p>Nine seconds later the model said hello.</p>
+<h2>Twice as fast</h2>
+<p>Tokens per second is this hobby's speedometer. In September, Qwen 3.8 managed about 30. The last model I tested, Inkling, did 40 to 50.</p>
+<p>Qwen 4 did 92 to 95.</p>
+<p>It ran my three standard tests. A tic-tac-toe game: playable as written. An aquarium: one leftover line of code that sent 46 of its 50 fish swimming off the screen. Delete the line and the reef filled up. And the temple, the exam this saga keeps coming back to:</p>
+<p><img alt="A red torii gate in front of a two-tier pagoda with dark curved roofs and a gold spire, round pink cherry trees on both sides, petals in the air, a soft sun and mountains in the distance. Japanese caption at the bottom with &quot;drag to look around&quot;." src="assets/make-no-mistakes/temple-oneshot.png" /></p>
+<p><em>First try, under four minutes, no errors. You can drag to look around.</em></p>
+<p>So I made the exam harder.</p>
+<h2>These are not voxels but triangles</h2>
+<p>Same sentence as always, plus three words: <em>in voxel style</em>. Voxel style means cute cubes, like the game Minecraft.</p>
+<pre><code>Build a single page HTML file with the Japanese temple in voxel style,
+surrounded by cherry blossom trees, swinging in the wind as a 3-D scene
+without using any libraries, and it must render even in Safari on the
+iPad
+</code></pre>
+<p>And this time it had to draw them with WebGL, the browser's bare 3D system, no helpers.</p>
+<p>It built this:</p>
+<p><img alt="A pagoda and cherry trees made entirely of sharp shards: black and red slivers stab out sideways from the tower, the trees are clouds of pink triangles on brown spikes." src="assets/make-no-mistakes/voxel-triangles.png" /></p>
+<p><em>Version one. Everything is where it should be. Nothing is a cube.</em></p>
+<p>I sent a screenshot and one line: <em>something is off these are not voxels but triangles.</em></p>
+<p>It rewrote a big part of the drawing code and sent a new version. I opened it.</p>
+<p><em>Same issue.</em></p>
+<h2>Guessed wrong</h2>
+<p>Pointing at a mistake you can see had worked before: <a href="/posts/2026-09-06-qwen-revisited/">in September</a>, Qwen 3.8 moved its floating treetops down onto their trunks when I told it to.</p>
+<p>This one you couldn't point at. The shards were a symptom. The model had just guessed at a cause and missed.</p>
+<p>I sent a second screenshot, again without a diagnosis. The third version came back.</p>
+<p><img alt="A pagoda made of blocks: four dark stacked roofs with a gold spire, a red torii gate in front, a sand path, and blocky pink cherry trees made of cubes on both sides, petals as small pink squares on the grass." src="assets/make-no-mistakes/voxel-fixed.png" /></p>
+<p><em>Version three. Cubes.</em></p>
+<p>My reply was four words: <em>i am sooo impressed.</em></p>
+<p>Afterwards I had my assistant compare the versions to find what had actually changed. Every cube face sat in a table as one row of numbers: first three that say which way the face points, then twelve for its four corners. The code that read the corners started two numbers too early. Like reading an address starting two words early: the house number ends up in the street name. So every cube face came out as a sliver.</p>
+<p>The second version had rewritten everything around that line and kept the line. The third went back to how the table was laid out, read the corners one by one, and added a check of its own.</p>
+<p>The whole conversation took 46,848 tokens.</p>
+<h2>Someone else's mistakes</h2>
+<p>One fix could be luck. So my assistant dug out the three broken files from earlier chapters that no local model had ever repaired, and handed them to Qwen 4 as if it had written them itself. Each round it got only what I would give it: a screenshot, the error message if there was one, and one sentence about what looked wrong. Three rounds per file, at most.</p>
+<p>A tic-tac-toe game by Qwen 3.8 where the X's and O's never showed up and every win crashed. Qwen 3.8 had made nine edits to it back then and fixed neither bug; in the end another AI fixed them. Qwen 4 fixed both in the first round.</p>
+<p>Inkling's 3D temple, the one that needed five fixes from me. The first round stopped the crash. Then the scene came up upside down, ground in the sky, no temple. No error message this time, only the picture and <em>looks upside down</em>. Qwen 4 found the camera code with its rows and columns swapped.</p>
+<p>And the <a href="/posts/2026-08-17-95-done-100-blue-sky/">blue-sky temple</a>. The one from August that never drew a single pixel in five rounds, and that Gemini, a far bigger model in the cloud, needed six more tries to rescue. Round one fixed the syntax error that had kept it blue. Round two fixed the next error, which turned it black. Round three, the walls came back as slivers, and Qwen 4 found a loop that built six corners for every face and then only wrote four. The same family of bug as its own voxels that morning.</p>
+<p><img alt="A two-tier red temple with dark roofs and a gold tip on a stone platform, a red torii gate on the left, cherry trees with blurry pink treetops, petals everywhere, a bright sun. Title at the top: Sakura Temple, drag to look around, pinch to zoom." src="assets/make-no-mistakes/august-temple-repaired.png" /></p>
+<p><em>Qwen 3.8's temple file from August, rendering for the first time. Repaired by its successor.</em></p>
+<p>Three files, seven rounds, no hand edits.</p>
+<p>The repairs also came back faster than the originals. The first temple had come out at 92 to 95 tokens a second. The repair rounds hit 166. My assistant spotted why. The engine has a trick: the model guesses several words ahead and checks them all in one go, the way you finish a friend's sentence. A repair is mostly the old file copied back with a few lines changed, so the guesses are almost always right.</p>
+<p>Make no mistakes, and it's even faster.</p>
+<h2>Twice as clever</h2>
+<p>My favorite line about programming: debugging is twice as hard as writing the code, so you need to be twice as clever to fix it as you were to write it. Brian Kernighan said it about people. It holds for AIs.</p>
+<p>There's a meme where people end every prompt with <em>make no mistakes</em>, as if the model had been planning to. I forgot to add it this morning.</p>
+<p>It didn't matter. Writing something once is the easy part. Fixing is where mistakes compound: every repair stacks on the last, and one bad guess makes the next one worse. That's how the blue-sky temple ended in August.</p>
+<p>Qwen 4 made mistakes all morning: a leftover line in the aquarium, shards instead of cubes, a wrong first guess.</p>
+<p>The temple from August has walls now.</p>
+</article>
+<nav class="post-nav"><a class="prev" href="/posts/2026-12-02-feedback-loop/">← Feedback Loop</a><span></span></nav>
+  </main>
+  <aside class="sidebar" id="sidebar"></aside>
+</div>
+<footer class="site">
+  <span>scriptease.dev — Notes from building with AI, one story at a time.</span>
+</footer>
+<script src="/posts.js"></script>
+<script src="/sidebar.js"></script>
+</body>
+</html>

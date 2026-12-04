@@ -1,5 +1,22 @@
 window.POSTS = [
   {
+    "slug": "2026-12-04-make-no-mistakes",
+    "title": "Make No Mistakes",
+    "hook": "Every AI model I've run on my laptop could build something on the first try. Point at a mistake and some could fix it. None could fix one I couldn't point at. This morning one did.",
+    "date": "2026-12-04",
+    "month": "2026-12",
+    "tags": [
+      "ai",
+      "llm",
+      "localai",
+      "webgl",
+      "saga"
+    ],
+    "sagas": [
+      "Local AI"
+    ]
+  },
+  {
     "slug": "2026-12-02-feedback-loop",
     "title": "Feedback Loop",
     "hook": "A screenshot landed in our team chat: an iPad that couldn't sync, and an error that just said \\\"Error 0\\\". We spent the next six hours cutting through bugs that were real but weren't it. When the one report with the full data finally arrived, it took us twenty minutes.",

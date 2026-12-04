@@ -6,6 +6,7 @@ Every post is available as markdown: append `.md` to the post URL without the tr
 
 ## Posts
 
+- [Make No Mistakes](https://scriptease.dev/posts/2026-12-04-make-no-mistakes.md): Every AI model I've run on my laptop could build something on the first try. Point at a mistake and some could fix it. None could fix one I couldn't point at. This morning one did.
 - [Feedback Loop](https://scriptease.dev/posts/2026-12-02-feedback-loop.md): A screenshot landed in our team chat: an iPad that couldn't sync, and an error that just said \"Error 0\". We spent the next six hours cutting through bugs that were real but weren't it. When the one report with the full data finally arrived, it took us twenty minutes.
 - [Fake It Till You Merge It](https://scriptease.dev/posts/2026-11-21-fake-it-till-you-merge-it.md): For three weeks I had a working prototype, and I didn't want to run it. Then I read about someone who hadn't built one at all. They'd built an impostor.
 - [A Zero Day a Day](https://scriptease.dev/posts/2026-11-19-a-zero-day-a-day.md): Tuesday night our servers got a new kernel. Wednesday morning two of them kept dying, every minute or so. By Wednesday evening we had worked around a security hole on our Java servers. Thursday at six, the next one was announced.
