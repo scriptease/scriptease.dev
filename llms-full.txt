@@ -32,6 +32,8 @@ Minesweeper is the old Windows game where you clear a field without stepping on 
 
 Nine minutes later it existed, a game that opens like any website. Eight rounds, one trick each. Among them: the tiny X, the fake "Close" button that is part of the ad, the cookie banner, the virus warning, the video you have to sit out, the "No thanks" link. A wrong click costs a life, opens a new ad, and explains why it was a trap. Three wrong clicks and the round is lost. At the end there's a printable cheat sheet with eight rules.
 
+![Round one of Adsweeper: a made-up recipe site for an apple tray bake, covered by three yellow pop-up ads (two for a "Wonder Pan PRO", one for "Majorca from €199"), each with a small X in its corner. On the right: 3 ads left, three hearts for misclicks left, a timer, and a tip: "Every ad has a small X somewhere, usually at the top right. Click only there. Don't touch the ad itself."](https://scriptease.dev/posts/2026-12-06-adsweeper/assets/adsweeper/round-one-small-x.jpg)
+
 Its German name is Werberäumer, a pun on *Minenräumer*, the German word for minesweeper, with *Werbung*, ads, as the mines.
 
 ## The X'es
@@ -61,8 +63,6 @@ The buttons were back. She was still stuck.
 After we'd cleaned up the table, she got my iPad back and played it to the end.
 
 On the way back she asked if she could have her own version, on her iPad. That link only worked on my devices, so I put the game on my website. Then I drew her a guide: two pen strokes on a screenshot, showing her how to put it on her home screen, next to her other apps.
-
-![The iPad's share menu for the Werberäumer page on agionline.de. A hand-drawn arrow points up at the share button, a hand-drawn tick points down at "Zum Home-Bildschirm" (Add to Home Screen).](https://scriptease.dev/posts/2026-12-06-adsweeper/assets/adsweeper/add-to-home-screen-guide.jpg)
 
 What I typed to my AI that evening:
 
