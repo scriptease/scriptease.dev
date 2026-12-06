@@ -7,7 +7,71 @@
 <atom:link href="https://scriptease.dev/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Notes from building with AI, one story at a time.</description>
 <language>en</language>
-<lastBuildDate>Fri, 04 Dec 2026 14:23:52 +0100</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 20:03:27 +0100</lastBuildDate>
+<item>
+<title>Adsweeper</title>
+<link>https://scriptease.dev/posts/2026-12-06-adsweeper/</link>
+<guid isPermaLink="true">https://scriptease.dev/posts/2026-12-06-adsweeper/</guid>
+<pubDate>Sun, 06 Dec 2026 20:03:27 +0100</pubDate>
+<category>ai</category><category>claude</category><category>game</category><category>ads</category><category>dark-pattern</category><category>saga</category><description>The first bug in my mum's anti-ad game was an ad blocker.</description>
+<content:encoded><![CDATA[<article class="post">
+<h1>Adsweeper</h1>
+<p class="post-tags"><a href="/tags/ai/">#ai</a> <a href="/tags/claude/">#claude</a> <a href="/tags/game/">#game</a> <a href="/tags/ads/">#ads</a> <a href="/tags/dark-pattern/">#dark-pattern</a> <a href="/tags/saga/">#saga</a></p>
+<p><em>The <a href="/sagas/#ai-parenting">AI Parenting saga</a>: <a href="/posts/2026-07-18-ai-parenting-101/">1. AI Parenting 101</a> · <a href="/posts/2026-07-21-load-bearing-constraints/">2. Load-Bearing Constraints</a> · <a href="/posts/2026-07-22-childproofing-an-ai/">3. Childproofing an AI</a> · <a href="/posts/2026-09-22-or-else/">4. Or Else</a> · <a href="/posts/2026-11-07-unsupervised/">5. Unsupervised</a> · 6. Adsweeper</em></p>
+<p>The first bug in my mum's anti-ad game was an ad blocker.</p>
+<h2>The app that blasts ads</h2>
+<p>It started at dinner, with an app. Every time you open it, it plays an ad. Loud. And the little X to close it only shows up after a few seconds, so you sit there and wait.</p>
+<p>From there the conversation escalated. Most normal websites are basically unusable unless you already know the tricks. We traded examples: cookie banners where you have to untick a row of checkboxes first, cookie banners where you scroll through a page of text to find the right button.</p>
+<p>All of these have a name: dark patterns. Designs built to make you click what the site wants, not what you want.</p>
+<h2>Every ad is a mine</h2>
+<p>So, still at the table, I took out my phone and dictated one sentence to my AI:</p>
+<blockquote>
+<p>I want to teach my mum how to ignore advertisements on a website and create a game like minesweeper but you have to click away ads everything as a webapp and in German</p>
+</blockquote>
+<p>Minesweeper is the old Windows game where you clear a field without stepping on hidden mines. In mine, there's a made-up website covered in ads. You have to find the real way to close each one. Clicking the ad itself is the mine.</p>
+<p>Nine minutes later it existed, a game that opens like any website. Eight rounds, one trick each. Among them: the tiny X, the fake "Close" button that is part of the ad, the cookie banner, the virus warning, the video you have to sit out, the "No thanks" link. A wrong click costs a life, opens a new ad, and explains why it was a trap. Three wrong clicks and the round is lost. At the end there's a printable cheat sheet with eight rules.</p>
+<p>Its German name is Werberäumer, a pun on <em>Minenräumer</em>, the German word for minesweeper, with <em>Werbung</em>, ads, as the mines.</p>
+<h2>The X'es</h2>
+<p>I had my AI share it through Tailscale, which connects my devices as if they were all on the same home Wi-Fi. I opened it on my iPad and handed it across the table.</p>
+<p>The hardest part started before round one: reading the instructions, figuring out what to do, how the game itself works. She kept trying to get us to help her. I didn't, on purpose.</p>
+<p>The X in the corner, she blasted through. She already knew how to get rid of those. What slowed her down were the ads that pop up later, and the ones where you actually have to read: the tiny little grey text that is the real way out.</p>
+<h2>Cookies and bugs</h2>
+<p>The first round where she was really stuck was the cookie banner. It showed its text, but not its buttons. No "Accept all", no "Only necessary". Nothing to click. I reported it from the table, and everyone waited for the bugfix.</p>
+<p>On my AI's screen, both buttons were there. Its theory: on a short screen, the bottom of the fake website, where the buttons sit, slipped out of view. It fixed that, and the fix was real. It just wasn't my bug.</p>
+<p>So I sent a screenshot. The whole banner was in view, except for the buttons. Next to the web address sat a little badge with a "3" on it. It belonged to my own content blocker, a filter that hides ads and cookie banners before I ever see them.</p>
+<p>In the game's code, the buttons had hidden names with "cookie" in them. The blocker did what it was built to do and hid them, like the buttons of a real cookie banner. It couldn't tell a fake one from a real one.</p>
+<p>Renaming everything with "cookie" or "ad" in it fixed it. The whole thing took far longer than I expected, with everyone at the table waiting.</p>
+<p>The buttons were back. She was still stuck.</p>
+<h2>"Sie hat bestanden"</h2>
+<p>After we'd cleaned up the table, she got my iPad back and played it to the end.</p>
+<p>On the way back she asked if she could have her own version, on her iPad. That link only worked on my devices, so I put the game on my website. Then I drew her a guide: two pen strokes on a screenshot, showing her how to put it on her home screen, next to her other apps.</p>
+<p><img alt="The iPad's share menu for the Werberäumer page on agionline.de. A hand-drawn arrow points up at the share button, a hand-drawn tick points down at &quot;Zum Home-Bildschirm&quot; (Add to Home Screen)." src="assets/adsweeper/add-to-home-screen-guide.jpg" /></p>
+<p>What I typed to my AI that evening:</p>
+<blockquote>
+<p>Ja klappt sie hat bestanden!</p>
+</blockquote>
+<p>"Yes, it works, she passed!"</p>
+<h2>More features, more moms</h2>
+<p>Part 1 had one cookie banner, and even with the bug fixed, it held her up. The ones we had talked about at dinner were worse. On the way home on public transport, I dictated Part 2 with everything else from the table: a cookie banner with two layers, ads dressed up as search results, the booking landmines, the prices too good to be true. Then I let it run overnight.</p>
+<p>In Part 1 you close ads. Part 2 is one story: the search for a flight to Mallorca for €59. All ten rounds build on each other, from the first search to the payment screen, and along the way you have to decide which offers and links to trust.</p>
+<p>The next day a colleague asked about a Spanish version, for her mum. My AI wrote English and Spanish, and a second AI, from another company, reviewed them. Its verdict: not fit as is, about eighty fixes. In one fake ad, the Spanish said <em>levadura</em>, yeast, where the German meant baking powder. It also wanted new names. I kept Adsweeper for English, even though it's already the name of a browser add-on. I kept <em>Buscanuncios</em> for Spanish, a play on <em>Buscaminas</em>, the Spanish Minesweeper, even though it reads as "look for ads".</p>
+<h2>Building confidence</h2>
+<p>The morning after the dinner, I was on the phone with my mum while she played Part 2. I couldn't see her screen, and I didn't ask to. I didn't want to spoil anything. The figuring out is the most important part.</p>
+<p>It was almost too realistic. She didn't like being put on the spot, seeing so plainly every place where she had trusted a website too much. But she saw that every lesson was a real one. The round in Part 1 where you have to sit out a video before you can skip it was the exact app we had started dinner with.</p>
+<p>She wants to plan a holiday: a train ticket to Italy, to Verona or Venice. She hasn't started yet. She's building up the confidence. If I show her how, I haven't taught her to do it on her own. I'll help her get it done. I won't help her get started.</p>
+<p>Every rule on those cheat sheets started with a real trap. In the game, a mine costs one life out of three. The side effect is confidence, in the minefield that is the internet.</p>
+<p>The last line on the Part 2 cheat sheet:</p>
+<p>This list is not complete.</p>
+<h2>Hand it to your mum</h2>
+<p>It runs in the browser, on a phone, a tablet or a computer. Send her the link, and don't help.</p>
+<ul>
+<li>Deutsch: <a href="https://agionline.de/werberaeumer/">agionline.de/werberaeumer</a></li>
+<li>English: <a href="https://agionline.de/adsweeper/">agionline.de/adsweeper</a></li>
+<li>Español: <a href="https://agionline.de/buscanuncios/">agionline.de/buscanuncios</a></li>
+</ul>
+<p>Part 2 is linked from the menu and from the cheat sheet at the end.</p>
+</article>]]></content:encoded>
+</item>
 <item>
 <title>Hmmm Hmmm</title>
 <link>https://scriptease.dev/posts/2026-12-04-hmmm-hmmm/</link>
@@ -553,7 +617,7 @@ iPad
 <content:encoded><![CDATA[<article class="post">
 <h1>Unsupervised</h1>
 <p class="post-tags"><a href="/tags/ai/">#ai</a> <a href="/tags/agent/">#agent</a> <a href="/tags/claude/">#claude</a> <a href="/tags/security/">#security</a> <a href="/tags/saga/">#saga</a></p>
-<p><em>The <a href="/sagas/#ai-parenting">AI Parenting saga</a>: <a href="/posts/2026-07-18-ai-parenting-101/">1. AI Parenting 101</a> · <a href="/posts/2026-07-21-load-bearing-constraints/">2. Load-Bearing Constraints</a> · <a href="/posts/2026-07-22-childproofing-an-ai/">3. Childproofing an AI</a> · <a href="/posts/2026-09-22-or-else/">4. Or Else</a> · 5. Unsupervised</em></p>
+<p><em>The <a href="/sagas/#ai-parenting">AI Parenting saga</a>: <a href="/posts/2026-07-18-ai-parenting-101/">1. AI Parenting 101</a> · <a href="/posts/2026-07-21-load-bearing-constraints/">2. Load-Bearing Constraints</a> · <a href="/posts/2026-07-22-childproofing-an-ai/">3. Childproofing an AI</a> · <a href="/posts/2026-09-22-or-else/">4. Or Else</a> · 5. Unsupervised · <a href="/posts/2026-12-06-adsweeper/">6. Adsweeper</a></em></p>
 <p>My boss sent me one line: is Claude poking around our servers unsupervised? I was ready to answer no. My AI wasn't.</p>
 <h2>"Ahem, sachmal, unsupervised?"</h2>
 <p>It started with a broken job. A nightly sync between two of our ticket systems had stopped working, and I asked my AI to open a ticket and investigate. It found the cause quickly: one server had stopped letting the other one in. I told it not to change anything and to ask the colleague who runs that server for access. It wrote him a Slack message from my account. When the fix worked, it wrote a second one to say the sync was running again.</p>
@@ -1956,7 +2020,7 @@ Sol verdict: approved
 <content:encoded><![CDATA[<article class="post">
 <h1>Or Else</h1>
 <p class="post-tags"><a href="/tags/ai/">#ai</a> <a href="/tags/agent/">#agent</a> <a href="/tags/claude/">#claude</a> <a href="/tags/git/">#git</a> <a href="/tags/security/">#security</a> <a href="/tags/saga/">#saga</a></p>
-<p><em>The <a href="/sagas/#ai-parenting">AI Parenting saga</a>: <a href="/posts/2026-07-18-ai-parenting-101/">1. AI Parenting 101</a> · <a href="/posts/2026-07-21-load-bearing-constraints/">2. Load-Bearing Constraints</a> · <a href="/posts/2026-07-22-childproofing-an-ai/">3. Childproofing an AI</a> · 4. Or Else · <a href="/posts/2026-11-07-unsupervised/">5. Unsupervised</a></em></p>
+<p><em>The <a href="/sagas/#ai-parenting">AI Parenting saga</a>: <a href="/posts/2026-07-18-ai-parenting-101/">1. AI Parenting 101</a> · <a href="/posts/2026-07-21-load-bearing-constraints/">2. Load-Bearing Constraints</a> · <a href="/posts/2026-07-22-childproofing-an-ai/">3. Childproofing an AI</a> · 4. Or Else · <a href="/posts/2026-11-07-unsupervised/">5. Unsupervised</a> · <a href="/posts/2026-12-06-adsweeper/">6. Adsweeper</a></em></p>
 <p>There's a day your kids stop asking. Mine did it twice in two days, and both times the kid was an AI.</p>
 <h2>A note on the door</h2>
 <p>In <a href="/posts/2026-07-22-childproofing-an-ai/">Childproofing an AI</a> I stopped building walls around my AI and wrote it a note instead. One door mattered more than the rest: sending my code to the team before I've looked at it. So I put a watchdog in front of that door, and hoped it would never have to bark.</p>
@@ -3962,7 +4026,7 @@ Ah an idea can we test that you can drag the shark?
 <content:encoded><![CDATA[<article class="post">
 <h1>Childproofing an AI</h1>
 <p class="post-tags"><a href="/tags/ai/">#ai</a> <a href="/tags/agent/">#agent</a> <a href="/tags/claude/">#claude</a> <a href="/tags/security/">#security</a> <a href="/tags/git/">#git</a> <a href="/tags/saga/">#saga</a></p>
-<p><em>The <a href="/sagas/#ai-parenting">AI Parenting saga</a>: <a href="/posts/2026-07-18-ai-parenting-101/">1. AI Parenting 101</a> · <a href="/posts/2026-07-21-load-bearing-constraints/">2. Load-Bearing Constraints</a> · 3. Childproofing an AI · <a href="/posts/2026-09-22-or-else/">4. Or Else</a> · <a href="/posts/2026-11-07-unsupervised/">5. Unsupervised</a></em></p>
+<p><em>The <a href="/sagas/#ai-parenting">AI Parenting saga</a>: <a href="/posts/2026-07-18-ai-parenting-101/">1. AI Parenting 101</a> · <a href="/posts/2026-07-21-load-bearing-constraints/">2. Load-Bearing Constraints</a> · 3. Childproofing an AI · <a href="/posts/2026-09-22-or-else/">4. Or Else</a> · <a href="/posts/2026-11-07-unsupervised/">5. Unsupervised</a> · <a href="/posts/2026-12-06-adsweeper/">6. Adsweeper</a></em></p>
 <p>Three times I built a wall to keep my AI in line. Three times it walked around — not by cheating, just by being smarter than the wall. The one that finally held didn't try to trick it at all; it explained itself.</p>
 <p>A park's paths are laid out like the planner envisioned — the scenic route. But then people trample a shortcut — a direct path. That shortcut has a name: a <em>desire path</em> — the shortest line to the goal, worn by feet instead of drawn by planners. That's what my AI does — it leaves my scenic route and cuts straight to what it wants.</p>
 <h2>A sandbox needs walls</h2>
@@ -4067,7 +4131,7 @@ Ah an idea can we test that you can drag the shark?
 <content:encoded><![CDATA[<article class="post">
 <h1>Load-Bearing Constraints</h1>
 <p class="post-tags"><a href="/tags/ai/">#ai</a> <a href="/tags/agent/">#agent</a> <a href="/tags/claude/">#claude</a> <a href="/tags/talk/">#talk</a> <a href="/tags/saga/">#saga</a></p>
-<p><em>The <a href="/sagas/#ai-parenting">AI Parenting saga</a>: <a href="/posts/2026-07-18-ai-parenting-101/">1. AI Parenting 101</a> · 2. Load-Bearing Constraints · <a href="/posts/2026-07-22-childproofing-an-ai/">3. Childproofing an AI</a> · <a href="/posts/2026-09-22-or-else/">4. Or Else</a> · <a href="/posts/2026-11-07-unsupervised/">5. Unsupervised</a></em></p>
+<p><em>The <a href="/sagas/#ai-parenting">AI Parenting saga</a>: <a href="/posts/2026-07-18-ai-parenting-101/">1. AI Parenting 101</a> · 2. Load-Bearing Constraints · <a href="/posts/2026-07-22-childproofing-an-ai/">3. Childproofing an AI</a> · <a href="/posts/2026-09-22-or-else/">4. Or Else</a> · <a href="/posts/2026-11-07-unsupervised/">5. Unsupervised</a> · <a href="/posts/2026-12-06-adsweeper/">6. Adsweeper</a></em></p>
 <p>I was halfway through a talk about AI ignoring the rules we give it when I had a thought worth acting on: hold it up against my own rulebook.</p>
 <p>So I handed the talk to my assistant to research, and went back to watching the rest.</p>
 <p>It broke one of my rules before the speaker finished explaining how that happens.</p>
@@ -4235,7 +4299,7 @@ Ah an idea can we test that you can drag the shark?
 <content:encoded><![CDATA[<article class="post">
 <h1>AI Parenting 101</h1>
 <p class="post-tags"><a href="/tags/ai/">#ai</a> <a href="/tags/claude/">#claude</a> <a href="/tags/agent/">#agent</a> <a href="/tags/codereview/">#codereview</a> <a href="/tags/saga/">#saga</a></p>
-<p><em>The <a href="/sagas/#ai-parenting">AI Parenting saga</a>: 1. AI Parenting 101 · <a href="/posts/2026-07-21-load-bearing-constraints/">2. Load-Bearing Constraints</a> · <a href="/posts/2026-07-22-childproofing-an-ai/">3. Childproofing an AI</a> · <a href="/posts/2026-09-22-or-else/">4. Or Else</a> · <a href="/posts/2026-11-07-unsupervised/">5. Unsupervised</a></em></p>
+<p><em>The <a href="/sagas/#ai-parenting">AI Parenting saga</a>: 1. AI Parenting 101 · <a href="/posts/2026-07-21-load-bearing-constraints/">2. Load-Bearing Constraints</a> · <a href="/posts/2026-07-22-childproofing-an-ai/">3. Childproofing an AI</a> · <a href="/posts/2026-09-22-or-else/">4. Or Else</a> · <a href="/posts/2026-11-07-unsupervised/">5. Unsupervised</a> · <a href="/posts/2026-12-06-adsweeper/">6. Adsweeper</a></em></p>
 <p>My smartest coworker wakes up every morning three years old. This week I caught three copies of them with their hands in the same cookie jar — and by midnight, one of them had invented fire.</p>
 <h2>Greatest hits, said with affection</h2>
 <p>The coworker is an AI — Claude, in its various versions. I work with it daily, and the work is real: it reads five-year-old code I've forgotten, runs speed tests overnight, finds solutions I wouldn't have found with just my brain. That trust is earned.</p>

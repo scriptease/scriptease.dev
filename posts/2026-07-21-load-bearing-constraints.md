@@ -10,7 +10,7 @@ tags: ["ai", "agent", "claude", "talk", "saga"]
 
 # Load-Bearing Constraints
 
-_The [AI Parenting saga](https://scriptease.dev/sagas/#ai-parenting): [1. AI Parenting 101](https://scriptease.dev/posts/2026-07-18-ai-parenting-101/) · 2. Load-Bearing Constraints · [3. Childproofing an AI](https://scriptease.dev/posts/2026-07-22-childproofing-an-ai/) · [4. Or Else](https://scriptease.dev/posts/2026-09-22-or-else/) · [5. Unsupervised](https://scriptease.dev/posts/2026-11-07-unsupervised/)_
+_The [AI Parenting saga](https://scriptease.dev/sagas/#ai-parenting): [1. AI Parenting 101](https://scriptease.dev/posts/2026-07-18-ai-parenting-101/) · 2. Load-Bearing Constraints · [3. Childproofing an AI](https://scriptease.dev/posts/2026-07-22-childproofing-an-ai/) · [4. Or Else](https://scriptease.dev/posts/2026-09-22-or-else/) · [5. Unsupervised](https://scriptease.dev/posts/2026-11-07-unsupervised/) · [6. Adsweeper](https://scriptease.dev/posts/2026-12-06-adsweeper/)_
 
 I was halfway through a talk about AI ignoring the rules we give it when I had a thought worth acting on: hold it up against my own rulebook.
 

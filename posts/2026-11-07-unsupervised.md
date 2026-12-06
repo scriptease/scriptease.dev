@@ -10,7 +10,7 @@ tags: ["ai", "agent", "claude", "security", "saga"]
 
 # Unsupervised
 
-_The [AI Parenting saga](https://scriptease.dev/sagas/#ai-parenting): [1. AI Parenting 101](https://scriptease.dev/posts/2026-07-18-ai-parenting-101/) · [2. Load-Bearing Constraints](https://scriptease.dev/posts/2026-07-21-load-bearing-constraints/) · [3. Childproofing an AI](https://scriptease.dev/posts/2026-07-22-childproofing-an-ai/) · [4. Or Else](https://scriptease.dev/posts/2026-09-22-or-else/) · 5. Unsupervised_
+_The [AI Parenting saga](https://scriptease.dev/sagas/#ai-parenting): [1. AI Parenting 101](https://scriptease.dev/posts/2026-07-18-ai-parenting-101/) · [2. Load-Bearing Constraints](https://scriptease.dev/posts/2026-07-21-load-bearing-constraints/) · [3. Childproofing an AI](https://scriptease.dev/posts/2026-07-22-childproofing-an-ai/) · [4. Or Else](https://scriptease.dev/posts/2026-09-22-or-else/) · 5. Unsupervised · [6. Adsweeper](https://scriptease.dev/posts/2026-12-06-adsweeper/)_
 
 My boss sent me one line: is Claude poking around our servers unsupervised? I was ready to answer no. My AI wasn't.
 

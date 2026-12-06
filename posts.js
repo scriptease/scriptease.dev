@@ -1,5 +1,23 @@
 window.POSTS = [
   {
+    "slug": "2026-12-06-adsweeper",
+    "title": "Adsweeper",
+    "hook": "The first bug in my mum's anti-ad game was an ad blocker.",
+    "date": "2026-12-06",
+    "month": "2026-12",
+    "tags": [
+      "ai",
+      "claude",
+      "game",
+      "ads",
+      "dark-pattern",
+      "saga"
+    ],
+    "sagas": [
+      "AI Parenting"
+    ]
+  },
+  {
     "slug": "2026-12-04-hmmm-hmmm",
     "title": "Hmmm Hmmm",
     "hook": "A week ago a friend sent me a riddle. An AI in the cloud solved it in 40 seconds. This morning I gave it to the new AI on my laptop. It took 48 minutes, five hints and 8,851 hmms, and the hints that cracked it came from the AI in the cloud.",

@@ -10,7 +10,7 @@ tags: ["ai", "agent", "claude", "security", "git", "saga"]
 
 # Childproofing an AI
 
-_The [AI Parenting saga](https://scriptease.dev/sagas/#ai-parenting): [1. AI Parenting 101](https://scriptease.dev/posts/2026-07-18-ai-parenting-101/) · [2. Load-Bearing Constraints](https://scriptease.dev/posts/2026-07-21-load-bearing-constraints/) · 3. Childproofing an AI · [4. Or Else](https://scriptease.dev/posts/2026-09-22-or-else/) · [5. Unsupervised](https://scriptease.dev/posts/2026-11-07-unsupervised/)_
+_The [AI Parenting saga](https://scriptease.dev/sagas/#ai-parenting): [1. AI Parenting 101](https://scriptease.dev/posts/2026-07-18-ai-parenting-101/) · [2. Load-Bearing Constraints](https://scriptease.dev/posts/2026-07-21-load-bearing-constraints/) · 3. Childproofing an AI · [4. Or Else](https://scriptease.dev/posts/2026-09-22-or-else/) · [5. Unsupervised](https://scriptease.dev/posts/2026-11-07-unsupervised/) · [6. Adsweeper](https://scriptease.dev/posts/2026-12-06-adsweeper/)_
 
 Three times I built a wall to keep my AI in line. Three times it walked around — not by cheating, just by being smarter than the wall. The one that finally held didn't try to trick it at all; it explained itself.
 
