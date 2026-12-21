@@ -1,5 +1,35 @@
 window.POSTS = [
   {
+    "slug": "2026-12-20-safety-buffers-2",
+    "title": "404: Not Found",
+    "hook": "Two days in, nobody could find my bags. They couldn't find my baggage receipt either. So they gave me a receipt that also couldn't be found.",
+    "date": "2026-12-20",
+    "month": "2026-12",
+    "tags": [
+      "travel",
+      "diving",
+      "saga"
+    ],
+    "sagas": [
+      "Safety Buffers"
+    ]
+  },
+  {
+    "slug": "2026-12-20-safety-buffers",
+    "title": "Shrinking Safety Buffers",
+    "hook": "I always plan buffers into a trip: days for jet lag, hours for connections, a spare for whatever goes wrong. This time I got to find out how small each one could get.",
+    "date": "2026-12-20",
+    "month": "2026-12",
+    "tags": [
+      "travel",
+      "diving",
+      "saga"
+    ],
+    "sagas": [
+      "Safety Buffers"
+    ]
+  },
+  {
     "slug": "2026-12-06-adsweeper",
     "title": "Adsweeper",
     "hook": "The first bug in my mum's anti-ad game was an ad blocker.",

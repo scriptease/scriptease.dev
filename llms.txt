@@ -6,6 +6,8 @@ Every post is available as markdown: append `.md` to the post URL without the tr
 
 ## Posts
 
+- [404: Not Found](https://scriptease.dev/posts/2026-12-20-safety-buffers-2.md): Two days in, nobody could find my bags. They couldn't find my baggage receipt either. So they gave me a receipt that also couldn't be found.
+- [Shrinking Safety Buffers](https://scriptease.dev/posts/2026-12-20-safety-buffers.md): I always plan buffers into a trip: days for jet lag, hours for connections, a spare for whatever goes wrong. This time I got to find out how small each one could get.
 - [Adsweeper](https://scriptease.dev/posts/2026-12-06-adsweeper.md): The first bug in my mum's anti-ad game was an ad blocker.
 - [Hmmm Hmmm](https://scriptease.dev/posts/2026-12-04-hmmm-hmmm.md): A week ago a friend sent me a riddle. An AI in the cloud solved it in 40 seconds. This morning I gave it to the new AI on my laptop. It took 48 minutes, five hints and 8,851 hmms, and the hints that cracked it came from the AI in the cloud.
 - [Make No Mistakes](https://scriptease.dev/posts/2026-12-04-make-no-mistakes.md): Every AI model I've run on my laptop could build something on the first try. Point at a mistake and some could fix it. None could fix one I couldn't point at. This morning one did.
