@@ -10,7 +10,7 @@ tags: ["ai", "agent", "claude", "shark", "underwater", "diving", "saga"]
 
 # Hosting Fish Slop
 
-_The [Fish Slop saga](https://scriptease.dev/sagas/#fish-slop): 1. Hosting Fish Slop · [2. Mugging the mugger](https://scriptease.dev/posts/2026-08-09-mugging-the-mugger/) · [3. Overachiever](https://scriptease.dev/posts/2026-08-09-overachiever/) · [4. Friendly Competition](https://scriptease.dev/posts/2026-08-16-friendly-competition/) · [5. Lost in Compression](https://scriptease.dev/posts/2026-08-25-lost-in-compression/)_
+_The [Fish Slop saga](https://scriptease.dev/sagas/#fish-slop): 1. Hosting Fish Slop · [2. Mugging the mugger](https://scriptease.dev/posts/2026-08-09-mugging-the-mugger/) · [3. Overachiever](https://scriptease.dev/posts/2026-08-09-overachiever/) · [4. Friendly Competition](https://scriptease.dev/posts/2026-08-16-friendly-competition/) · [5. Lost in Compression](https://scriptease.dev/posts/2026-08-25-lost-in-compression/) · [6. Mom in the Loop](https://scriptease.dev/posts/2026-12-23-mom-in-the-loop/)_
 
 I set out to build something soothing. Within the hour I'd made myself the shark, and I was dragging him across a coral reef to terrorize the fish.
 

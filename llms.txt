@@ -6,6 +6,7 @@ Every post is available as markdown: append `.md` to the post URL without the tr
 
 ## Posts
 
+- [Mom in the Loop](https://scriptease.dev/posts/2026-12-23-mom-in-the-loop.md): From Thailand, I asked my laptop in Munich for sharks, whales and a turtle that has to come up for air. It took itself down instead. Twice. Both times my mom brought it back.
 - [404: Not Found](https://scriptease.dev/posts/2026-12-20-safety-buffers-2.md): Two days in, nobody could find my bags. They couldn't find my baggage receipt either. So they gave me a receipt that also couldn't be found.
 - [Shrinking Safety Buffers](https://scriptease.dev/posts/2026-12-20-safety-buffers.md): I always plan buffers into a trip: days for jet lag, hours for connections, a spare for whatever goes wrong. This time I got to find out how small each one could get.
 - [Adsweeper](https://scriptease.dev/posts/2026-12-06-adsweeper.md): The first bug in my mum's anti-ad game was an ad blocker.

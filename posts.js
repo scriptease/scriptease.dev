@@ -1,5 +1,22 @@
 window.POSTS = [
   {
+    "slug": "2026-12-23-mom-in-the-loop",
+    "title": "Mom in the Loop",
+    "hook": "From Thailand, I asked my laptop in Munich for sharks, whales and a turtle that has to come up for air. It took itself down instead. Twice. Both times my mom brought it back.",
+    "date": "2026-12-23",
+    "month": "2026-12",
+    "tags": [
+      "ai",
+      "claude",
+      "agent",
+      "mac",
+      "saga"
+    ],
+    "sagas": [
+      "Fish Slop"
+    ]
+  },
+  {
     "slug": "2026-12-20-safety-buffers-2",
     "title": "404: Not Found",
     "hook": "Two days in, nobody could find my bags. They couldn't find my baggage receipt either. So they gave me a receipt that also couldn't be found.",
