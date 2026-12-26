@@ -1,5 +1,20 @@
 window.POSTS = [
   {
+    "slug": "2026-12-26-editor-in-chief",
+    "title": "Remote Image Editor in Chief",
+    "hook": "This year I spent Christmas on a dive boat and tasked Claude to be my editor in chief back home.",
+    "date": "2026-12-26",
+    "month": "2026-12",
+    "tags": [
+      "ai",
+      "claude",
+      "agent",
+      "photography",
+      "diving"
+    ],
+    "sagas": []
+  },
+  {
     "slug": "2026-12-23-mom-in-the-loop",
     "title": "Mom in the Loop",
     "hook": "From Thailand, I asked my laptop in Munich for sharks, whales and a turtle that has to come up for air. It took itself down instead. Twice. Both times my mom brought it back.",
